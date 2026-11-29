@@ -1,16 +1,16 @@
 {
-  "tag_name": "v99.99.99-build999999936",
-  "name": "WenKai Music 99.99.99 (999999936)",
-  "body": "## 文凯音乐 99.99.99（999999936）\n\n- 修复完整歌曲被十几秒的提示音抢先播放的问题。跨插件、跨渠道取址只接受通过时长核验的候选；限制探测流量，不为比对而下载整首歌曲。\n- 修复手动换到正常音源后，再次播放仍命中旧短片段的问题。已确认时长错误的播放缓存会自动移除。\n- 歌曲列表的单曲「⋯」菜单新增「清除缓存」。只清这首歌的播放缓存，不影响手动下载和其他歌曲。\n\nSHA-256 (`WenKaiMusic-99.99.99-v999999936-com.luna.music.apk`):\n`a808817678b56e066eb63642cab6c89e2a27d189782a1ced6c79e7b4686ac261`",
+  "tag_name": "v99.99.99-build999999937",
+  "name": "WenKai Music 99.99.99 (999999937)",
+  "body": "## 文凯音乐 99.99.99（999999937）\n\n- 修复从 QQ 音乐安卓客户端分享歌单时，文凯音乐提示「未识别歌单链接」的问题。现在可以直接粘贴 `i2.y.qq.com` 的歌单详情页链接，无需手动修改网址。\n- 已在模拟器验证：295 首的公开歌单可以完整导入并重新打开，重复导入不会生成第二份。\n\nSHA-256 (`WenKaiMusic-99.99.99-v999999937-com.luna.music.apk`):\n`31bb4104d8d038d4cc1b730ebb1ea5068ec55cf97c47ab97baba379cdf0f386b`",
   "draft": false,
   "prerelease": false,
-  "published_at": "2026-11-26T15:58:29Z",
+  "published_at": "2026-11-29T06:09:51Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/Pride-lee/wenkai-music-releases/releases/assets/796626876",
-      "id": 796626876,
-      "node_id": "RA_kwDOViLMzc4ve4-8",
-      "name": "WenKaiMusic-99.99.99-v999999936-com.luna.music.apk",
+      "url": "https://api.github.com/repos/Pride-lee/wenkai-music-releases/releases/assets/807317432",
+      "id": 807317432,
+      "node_id": "RA_kwDOViLMzc4wHq-4",
+      "name": "WenKaiMusic-99.99.99-v999999937-com.luna.music.apk",
       "label": "",
       "uploader": {
         "login": "Pride-lee",
@@ -36,11 +36,11 @@
       "content_type": "application/vnd.android.package-archive",
       "state": "uploaded",
       "size": 26730885,
-      "digest": "sha256:a808817678b56e066eb63642cab6c89e2a27d189782a1ced6c79e7b4686ac261",
+      "digest": "sha256:31bb4104d8d038d4cc1b730ebb1ea5068ec55cf97c47ab97baba379cdf0f386b",
       "download_count": 0,
-      "created_at": "2026-11-26T15:58:08Z",
-      "updated_at": "2026-11-26T15:58:25Z",
-      "browser_download_url": "https://github.com/Pride-lee/wenkai-music-releases/releases/download/v99.99.99-build999999936/WenKaiMusic-99.99.99-v999999936-com.luna.music.apk"
+      "created_at": "2026-11-29T06:09:29Z",
+      "updated_at": "2026-11-29T06:09:50Z",
+      "browser_download_url": "https://github.com/Pride-lee/wenkai-music-releases/releases/download/v99.99.99-build999999937/WenKaiMusic-99.99.99-v999999937-com.luna.music.apk"
     }
   ]
 }
